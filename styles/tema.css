@@ -151,3 +151,85 @@
     scale: 1.12;
   }
 }
+
+/* ===== PASE (boletos digitales): naipe de la Reina de Corazones. Solo aparece cuando el link trae ?id=CODIGO ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase {
+  width: min(100% - 2.5rem, 270px);
+  margin: 1.5rem auto 2.5rem;
+  text-align: center;
+}
+.pase * {
+  box-sizing: border-box;
+}
+.pase p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.pase .pase-nombre {
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase-tarjeta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 378px;
+  padding: 4.4rem 1.6rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow:
+    inset 0 0 0 10px #fff,
+    inset 0 0 0 11.5px var(--t-primario),
+    0 14px 30px rgba(45, 62, 80, 0.3);
+  rotate: -2deg;
+}
+.pase-tarjeta::before,
+.pase-tarjeta::after {
+  content: "Q\A♥";
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  white-space: pre;
+  font: 1.7rem/1 var(--t-font-titulo);
+  color: var(--t-acento);
+}
+.pase-tarjeta::after {
+  inset: auto 22px 20px auto;
+  rotate: 180deg;
+}
+.pase .pase-titulo {
+  font-family: var(--t-font-titulo);
+  font-size: 1.25rem;
+  line-height: 1.25;
+  color: var(--t-primario);
+  text-wrap: balance;
+}
+.pase .pase-reservado {
+  margin-top: 1rem;
+  font-family: var(--t-font-texto);
+  font-size: 1.1rem;
+}
+.pase .pase-nombre {
+  font-family: var(--t-font-titulo);
+  font-size: 1.9rem;
+  color: var(--t-acento);
+}
+.pase .pase-lugares {
+  margin-top: 0.8rem;
+  font-family: var(--t-font-texto);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+/* Con el pase la hoja crece y su orilla quemada se estira: el fondo siguiente sube más para no dejar hueco */
+.section-galeria:has(.pase:not([hidden])) + .section-message {
+  margin-top: -120px;
+  padding-top: calc(3rem + 70px);
+}

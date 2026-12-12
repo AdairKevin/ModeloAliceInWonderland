@@ -139,6 +139,11 @@
     "titulo": "Mesa de regalos",
     "texto": "Su presencia es nuestro mayor regalo, pero si desean tener un detalle, cualquier muestra de cariño será recibida con profunda gratitud. Dejamos a su libre elección el presente que deseen brindarme en este dia."
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Pase al País de las Maravillas",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos de la vida <br />merecen ser compartidos",
     "destacado": "¡Gracias por acompañarnos!",
