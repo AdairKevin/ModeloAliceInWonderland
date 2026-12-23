@@ -1,24 +1,24 @@
 {
   "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Para ocultar una sección pon su clave en false (ejemplo: \"instagram\": false) o agrega \"mostrar\": false dentro de ella para conservar sus textos. Los textos aceptan <br /> para saltos de línea. La fecha de evento.inicio la usan la cuenta regresiva y el calendario.",
   "pagina": {
-    "titulo": "Invitacion Lesly Michelle"
+    "titulo": "Mis XV Valentina · País de las Maravillas"
   },
   "evento": {
-    "inicio": "2026-08-01T16:00",
+    "inicio": "2027-03-20T16:00",
     "duracionHoras": 6,
-    "tituloCalendario": "XV años de Lesly Michelle",
-    "lugarCalendario": "Lugar del evento"
+    "tituloCalendario": "XV años de Valentina",
+    "lugarCalendario": "Jardín de las Maravillas"
   },
   "sobre": {
     "tooltip": "Da click",
     "carta": "Estás invitado",
-    "cartaNombre": "Lesly Michelle"
+    "cartaNombre": "Valentina"
   },
   "portada": {
     "foto": "./assets/img/fondo inicial.jpg",
     "fotoAlt": "photo",
     "titulo": "Mis XV",
-    "nombre": "Lesly Michelle"
+    "nombre": "Valentina"
   },
   "musica": {
     "cancion": "Alice in wonderland",
@@ -44,24 +44,24 @@
       {
         "titulo": "Mis padres",
         "nombres": [
-          "José Raymundo García Hernández",
-          "María del Carmen García Tejeda"
+          "Ricardo Montiel Vega",
+          "Mariana Rosas Ortega"
         ]
       },
       {
         "titulo": "Acompañados de mis padrinos",
         "nombres": [
-          "Ramón García Martínez",
-          "Cruz Dora Hernández Santos"
+          "Fernando Solís Prado",
+          "Isabel Ruiz Navarro"
         ]
       }
     ],
     "fraseTitulo": "Mis XV",
-    "nombre": "Lesly Michelle",
+    "nombre": "Valentina",
     "fechaTexto": "Se realizará el día",
     "fecha": {
       "dia": "SÁBADO",
-      "fecha": "01/08/2026",
+      "fecha": "20/03/2027",
       "hora": "a las 16:00 hrs"
     }
   },
@@ -81,14 +81,14 @@
     "ceremonia": {
       "titulo": "Ceremonia",
       "hora": "4:00 PM",
-      "lugar": "Parroquia de Nuestra Señora de la Soledad",
+      "lugar": "Parroquia de San José, Av. de la Paz 100, Col. Centro",
       "mapa": "#",
       "boton": "VER UBICACIÓN"
     },
     "recepcion": {
       "titulo": "Recepción",
       "hora": "5:30 PM",
-      "lugar": "Sur 2-A, entre Ote 36-A y 37",
+      "lugar": "Jardín de las Maravillas, Calle de los Olivos 25, Col. Jardines",
       "mapa": "#",
       "boton": "VER UBICACIÓN"
     }
@@ -158,16 +158,21 @@
     "whatsapp": "",
     "mensajeWhatsapp": {
       "saludo": "¡Hola! Soy",
-      "asiste": "Confirmo mi asistencia a XV años de Lesly Michelle ✨",
+      "asiste": "Confirmo mi asistencia a XV años de Valentina ✨",
       "asistentes": "Número de asistentes",
-      "noAsiste": "Lamentablemente no podré asistir a XV años de Lesly Michelle.",
+      "noAsiste": "Lamentablemente no podré asistir a XV años de Valentina.",
       "mensaje": "Mensaje"
     }
   },
   "footer": {
-    "texto": "Diseña tu invitación con",
-    "marca": "Mirai",
-    "link": "https://www.facebook.com/profile.php?id=61568997140138",
-    "anio": ""
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Pa%C3%ADs%20de%20las%20Maravillas%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }
