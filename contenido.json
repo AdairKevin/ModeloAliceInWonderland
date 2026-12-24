@@ -21,7 +21,7 @@
     "nombre": "Valentina"
   },
   "musica": {
-    "cancion": "Alice in wonderland",
+    "cancion": "Alicia en el País de las Maravillas",
     "artista": "",
     "archivo": "./assets/music/Alice's Theme From Alice in Wonderland_Soundtrack Version.mp3",
     "botonFlotanteAria": "Pausar o reproducir música"
@@ -39,7 +39,7 @@
   },
   "dedicatoria": false,
   "invitacion": {
-    "saludo": "QUERIDOS AMIGOS Y FAMILIARES, TENGO EL GUSTO DE INVITARLOS <br /><br />A CELEBRAR CONMIGO UNO DE LOS DIAS MAS IMPORTANTES DE MI VIDA <br /><br />JUNTO CON MIS PADRES Y PADRINOS, QUIENES ME HAN ACOMPAÑADO EN CADA PASO.",
+    "saludo": "QUERIDOS AMIGOS Y FAMILIARES, TENGO EL GUSTO DE INVITARLOS <br /><br />A CELEBRAR CONMIGO UNO DE LOS DÍAS MÁS IMPORTANTES DE MI VIDA <br /><br />JUNTO CON MIS PADRES Y PADRINOS, QUIENES ME HAN ACOMPAÑADO EN CADA PASO.",
     "familiaArriba": [
       {
         "titulo": "Mis padres",
@@ -49,7 +49,7 @@
         ]
       },
       {
-        "titulo": "Acompañados de mis padrinos",
+        "titulo": "Acompañada de mis padrinos",
         "nombres": [
           "Fernando Solís Prado",
           "Isabel Ruiz Navarro"
@@ -82,20 +82,20 @@
       "titulo": "Ceremonia",
       "hora": "4:00 PM",
       "lugar": "Parroquia de San José, Av. de la Paz 100, Col. Centro",
-      "mapa": "#",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20de%20San%20Jos%C3%A9%2C%20Av.%20de%20la%20Paz%20100",
       "boton": "VER UBICACIÓN"
     },
     "recepcion": {
       "titulo": "Recepción",
       "hora": "5:30 PM",
       "lugar": "Jardín de las Maravillas, Calle de los Olivos 25, Col. Jardines",
-      "mapa": "#",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20de%20las%20Maravillas%2C%20Calle%20de%20los%20Olivos%2025",
       "boton": "VER UBICACIÓN"
     }
   },
   "itinerario": {
     "titulo": "",
-    "imagen": "./assets/img/conejo2.png",
+    "imagen": "./assets/img/conejo2.webp",
     "actividades": [
       {
         "hora": "04:00 PM",
@@ -126,9 +126,9 @@
   "instagram": {
     "titulo": "Captura el momento",
     "texto": "¡No llegues tarde! Comparte tus fotos de este día maravilloso y etiqueta a la quinceañera.",
-    "usuario": "@usuario",
+    "usuario": "@valentina.xv",
     "hashtag": "#MisXV",
-    "link": "#",
+    "link": "https://www.instagram.com/",
     "boton": "Etiquetar en Instagram"
   },
   "vestimenta": {
@@ -137,7 +137,7 @@
   },
   "regalos": {
     "titulo": "Mesa de regalos",
-    "texto": "Su presencia es nuestro mayor regalo, pero si desean tener un detalle, cualquier muestra de cariño será recibida con profunda gratitud. Dejamos a su libre elección el presente que deseen brindarme en este dia."
+    "texto": "Su presencia es nuestro mayor regalo, pero si desean tener un detalle, cualquier muestra de cariño será recibida con profunda gratitud. Dejamos a su libre elección el presente que deseen brindarme en este día."
   },
   "boletos": {
     "evento": "DEMO",
